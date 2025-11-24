@@ -1,5 +1,3 @@
-# Collar Locker and Golden Spatula
-
 The Collar Locker allows locking and unlocking the collar and paws of an owned pet. The Golden Spatula can be used by non-owners to forciably remove locked collars and paws.
 
 ###### Added in v1.6.0

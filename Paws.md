@@ -1,5 +1,3 @@
-# Paws
-
 Paws can be used to prevent a pet from holding certain items or iteracting with certain blocks. Foot paws can be used to force a pet to crawl.
 
 ###### Added in v1.5.0

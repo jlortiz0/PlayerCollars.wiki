@@ -1,5 +1,3 @@
-# Leashable Collars
-
 Welcome to the Leashable Collars wiki. If you are new to the mod, you should start by crafting a [Collar](collar).
 
 ## Credits

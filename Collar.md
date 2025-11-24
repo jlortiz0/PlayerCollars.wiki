@@ -1,5 +1,3 @@
-# Collar
-
 The collar and owner system is the basis of the rest of the features in the mod.
 
 ## Recipe

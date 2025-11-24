@@ -1,5 +1,3 @@
-# Blocks
-
 ## Human-Sized Dog Bed
 
 The Human-Sized Dog Bed is a bed that sits lower than a typical Minecraft bed, perfect for pets. The raised sides prevent them from rolling out of bed and provide comfort. If you like using this item in-game, you may want to consider getting one in real life.

@@ -1,5 +1,3 @@
-# Clicker
-
 The clicker makes noise that can be used to force pets to turn towards you.
 
 ###### Added in v1.1.0

@@ -1,5 +1,3 @@
-# Deed of Ownership
-
 The deed of ownership can be used to create a collar for a specific pet, as well as allow the owner mechanic from this mod to work with Trinkets (1.21.1) or Accessories (1.21.4+) from other mods, as long as they are in `#c:collar`.
 
 ###### Added in v1.5.0
