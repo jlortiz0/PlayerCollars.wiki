@@ -10,12 +10,13 @@ For both recipes, any dye can be used.
 
 ## Menu
 
-While holding the collar, shift+rclick to open the collar menu. This menu will let you adjust the color of the color (and paw, if present), as well as become the owner of the collar. Colors are in hex format - if you're not sure how to format a color, try using this [HTML Color Picker](https://htmlcolors.com/google-color-picker) to find a color and copy the HEX color.
+While holding the collar, shift+rclick to open the collar menu. This menu will let you adjust the color of the color (and paw, if present), as well as become the owner of the collar. Make sure to press "Done" to save your changes; pressing "Cancel" or the escape key will revert the collar to how it was before.
+
+Colors are in hex format - if you're not sure how to format a color, try using this [HTML Color Picker](https://htmlcolors.com/google-color-picker) to find a color and copy the HEX color.
 
 ![Collar GUI](assets/gui-collar.png)
 
 If you are the owner of a collar, you can revoke ownership with the menu. If the collar is owned by another player, you will not be able to modify the owner. As a pet, you will take damage when attacking your owner.
-
 
 ![Collar GUI Owned by other player](assets/gui-collar2.png)
 

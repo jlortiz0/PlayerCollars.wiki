@@ -14,4 +14,4 @@ Right click to activate the clicker. Nearby pets will be forced to turn towards 
 
 ## Enchantment
 
-The clicker can be enchanted with Audible to increase the range of the clicker's forced-turning effect. Prior to v1.3.0, the vanilla Lure enchantment was used instead.
+The clicker can be enchanted with Audible to increase the range of the clicker's forced-turning effect. Prior to v1.3.0, the vanilla Lure enchantment was used instead, and was required to activate turning.
